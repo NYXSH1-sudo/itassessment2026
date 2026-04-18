@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NYXSociety // Ethical Hacker Portal</title>
+  <meta name="description" content="Cybersecurity research, ethical hacking tools, and penetration testing resources." />
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Reveal animation -->
+  <style>
+    .reveal { opacity:0; transform:translateY(24px); transition:opacity 0.7s ease,transform 0.7s ease; }
+    .reveal.revealed { opacity:1; transform:none; }
+    .reveal-delay-1 { transition-delay:0.1s; }
+    .reveal-delay-2 { transition-delay:0.2s; }
+    .reveal-delay-3 { transition-delay:0.3s; }
+  </style>
+</head>
+<body>
+
+<!-- ══ NAVIGATION ══════════════════════════════════ -->
+<nav id="main-nav" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo" aria-label="NYXSociety Home">
+      &nbsp;NYXSOCIETY
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="tools.html">Tools</a></li>
+      <li><a href="blog.html">Write-Ups</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ══ HERO / SLIDER ═══════════════════════════════ -->
+<section class="hero" aria-label="Hero banner">
+  <div class="slider" role="img" aria-label="Rotating cybersecurity imagery">
+    <div class="slide slide-1 active" aria-hidden="true"></div>
+    <div class="slide slide-2" aria-hidden="true"></div>
+    <div class="slide slide-3" aria-hidden="true"></div>
+  </div>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="hero-diagonal" aria-hidden="true"></div>
+
+  <button class="slider-arrow prev" aria-label="Previous slide">&#8592;</button>
+  <button class="slider-arrow next" aria-label="Next slide">&#8594;</button>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">AUTHORIZED // ETHICAL // RESEARCH</div>
+    <h1 class="hero-title glitch" data-text="CONTROL THE">
+      CONTROL THE
+      <span class="line2">SYSTEM.</span>
+    </h1>
+    <p class="hero-subtitle typewriter">
+      <span class="typewriter-text"></span><span class="typewriter" aria-hidden="true"></span>
+    </p>
+    <div class="hero-cta">
+      <a href="about.html" class="btn btn-primary">&#62; WHO AM I</a>
+      <a href="tools.html" class="btn btn-outline">TOOLKIT</a>
+      <a href="blog.html" class="btn btn-ghost">WRITE-UPS</a>
+    </div>
+  </div>
+
+  <div class="slider-dots" role="tablist" aria-label="Slide navigation">
+    <div class="dot active" role="tab" aria-label="Slide 1" tabindex="0"></div>
+    <div class="dot" role="tab" aria-label="Slide 2" tabindex="0"></div>
+    <div class="dot" role="tab" aria-label="Slide 3" tabindex="0"></div>
+  </div>
+</section>
+
+<!-- ══ STATS ════════════════════════════════════════ -->
+<div class="stats-bar">
+  <div class="container">
+    <div class="stats-inner">
+      <div class="stat-item reveal">
+        <span class="stat-num" data-val="247" data-sfx="+">0</span>
+        <span class="stat-label">CVEs Disclosed</span>
+      </div>
+      <div class="stat-item reveal reveal-delay-1">
+        <span class="stat-num" data-val="89" data-sfx="">0</span>
+        <span class="stat-label">Bug Bounties</span>
+      </div>
+      <div class="stat-item reveal reveal-delay-2">
+        <span class="stat-num" data-val="12" data-sfx="">0</span>
+        <span class="stat-label">Certifications</span>
+      </div>
+      <div class="stat-item reveal reveal-delay-3">
+        <span class="stat-num" data-val="5" data-sfx="">0</span>
+        <span class="stat-label">Years Active</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ SERVICES ════════════════════════════════════ -->
+<section class="section" aria-labelledby="services-heading">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">// CAPABILITIES</div>
+      <h2 class="section-title" id="services-heading">WHAT I DO</h2>
+      <p class="section-desc">
+        Authorized security assessments, research, and education. Every test, every exploit — strictly within legal boundaries.
+      </p>
+    </div>
+
+    <div class="card-grid reveal">
+      <div class="card">
+        <div class="card-number">// 01</div>
+        <span class="card-icon" aria-hidden="true">⚔</span>
+        <h3 class="card-title">PENETRATION TESTING</h3>
+        <p class="card-text">Full-scope red team engagements — network, web app, and social engineering assessments using industry-standard methodologies.</p>
+      </div>
+      <div class="card">
+        <div class="card-number">// 02</div>
+        <span class="card-icon" aria-hidden="true">🔬</span>
+        <h3 class="card-title">VULNERABILITY RESEARCH</h3>
+        <p class="card-text">Zero-day discovery, CVE documentation, and responsible disclosure to vendors and national databases.</p>
+      </div>
+      <div class="card">
+        <div class="card-number">// 03</div>
+        <span class="card-icon" aria-hidden="true">🕵</span>
+        <h3 class="card-title">DIGITAL FORENSICS</h3>
+        <p class="card-text">Memory analysis, disk forensics, malware reverse engineering, and incident response for compromised systems.</p>
+      </div>
+      <div class="card">
+        <div class="card-number">// 04</div>
+        <span class="card-icon" aria-hidden="true">📡</span>
+        <h3 class="card-title">OSINT INTELLIGENCE</h3>
+        <p class="card-text">Open source intelligence gathering, threat actor profiling, and attack surface enumeration using passive techniques.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TERMINAL BLOCK ════════════════════════════════ -->
+<section class="section section-alt" aria-label="Terminal demonstration">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;" class="reveal">
+      <div>
+        <div class="section-label">// METHODOLOGY</div>
+        <h2 class="section-title">RECON. EXPLOIT.<br>REPORT.</h2>
+        <p class="section-desc" style="margin-bottom:1.5rem;">
+          Every engagement follows a rigorous kill-chain: passive recon, active enumeration, exploitation, post-exploitation, and a full written report with remediation steps.
+        </p>
+        <a href="about.html" class="btn btn-outline">READ MY APPROACH</a>
+      </div>
+      <div class="terminal-block">
+        <div class="t-bar">
+          <div class="t-dot red"></div>
+          <div class="t-dot yellow"></div>
+          <div class="t-dot green"></div>
+        </div>
+        <span class="t-line"><span class="t-prompt">root@fsoc ~# </span><span class="t-cmd">nmap -sV -sC -p- 10.10.14.21</span></span>
+        <span class="t-line t-out">Starting Nmap scan...</span>
+        <span class="t-line t-out">PORT     STATE SERVICE    VERSION</span>
+        <span class="t-line t-ok">22/tcp   open  ssh        OpenSSH 8.2</span>
+        <span class="t-line t-ok">80/tcp   open  http       nginx 1.18.0</span>
+        <span class="t-line t-err">443/tcp  open  ssl/https  Apache httpd</span>
+        <span class="t-line t-out">8080/tcp open  http-proxy squid 4.13</span>
+        <span class="t-line">&nbsp;</span>
+        <span class="t-line"><span class="t-prompt">root@fsoc ~# </span><span class="t-cmd">gobuster dir -u http://10.10.14.21 -w /usr/share/wordlists/dirb/common.txt</span></span>
+        <span class="t-line t-ok">/admin   (Status: 301)</span>
+        <span class="t-line t-ok">/backup  (Status: 200)</span>
+        <span class="t-line t-err">/config  (Status: 403)</span>
+        <span class="t-line">&nbsp;</span>
+        <span class="t-line"><span class="t-prompt">root@fsoc ~# </span><span class="t-cmd">_</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ LATEST WRITE-UPS TEASER ════════════════════ -->
+<section class="section" aria-labelledby="writeups-heading">
+  <div class="container">
+    <div class="reveal" style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:0;">
+      <div>
+        <div class="section-label">// LATEST WRITE-UPS</div>
+        <h2 class="section-title" id="writeups-heading">FROM THE FIELD</h2>
+      </div>
+      <a href="blog.html" class="btn btn-ghost" style="margin-bottom:1rem;">ALL POSTS →</a>
+    </div>
+    <div class="blog-grid reveal" style="margin-top:2rem;grid-template-columns:repeat(3,1fr);">
+      <a href="blog.html" class="blog-card">
+        <img src="images/gallery/thumb1.jpg" alt="Screenshot of a vulnerable login form during a CTF challenge" class="blog-card-img" />
+        <div class="blog-card-body">
+          <div class="blog-card-meta"><span>CTF</span><span>WEB</span></div>
+          <div class="blog-card-title">SQL Injection to Root: HackTheBox Writeup</div>
+          <p class="blog-card-excerpt">Chaining a UNION-based SQLi with a file write to achieve RCE on a misconfigured MySQL instance.</p>
+        </div>
+      </a>
+      <a href="blog.html" class="blog-card">
+        <img src="images/gallery/thumb2.jpg" alt="Network traffic capture showing suspicious DNS exfiltration" class="blog-card-img" />
+        <div class="blog-card-body">
+          <div class="blog-card-meta"><span>NETWORK</span><span>FORENSICS</span></div>
+          <div class="blog-card-title">DNS Tunneling: Detection & Prevention</div>
+          <p class="blog-card-excerpt">How attackers use DNS to exfiltrate data and the Wireshark/Zeek signatures to catch them.</p>
+        </div>
+      </a>
+      <a href="blog.html" class="blog-card">
+        <img src="images/gallery/thumb3.jpg" alt="Malware code disassembly in reverse engineering tool" class="blog-card-img" />
+        <div class="blog-card-body">
+          <div class="blog-card-meta"><span>MALWARE</span><span>RE</span></div>
+          <div class="blog-card-title">Reversing a Banking Trojan with Ghidra</div>
+          <p class="blog-card-excerpt">Step-by-step static and dynamic analysis of a credential-harvesting dropper in the wild.</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ════════════════════════════════════════ -->
+<footer role="contentinfo">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo" style="margin-bottom:1rem;">&nbsp;NYXSOCIETY</div>
+        <p>Authorized security research &amp; ethical hacking.<br />All activities performed with explicit written permission.</p>
+        <p style="margin-top:1rem;">📍 Kathmandu, Nepal<br />
+          ✉ <a href="sheshanksharma61@gmail.com">sheshanksharma61@gmail.com</a>
+        </p>
+      </div>
+      <div>
+        <div class="footer-col-title">// NAVIGATE</div>
+        <ul class="footer-links" role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="tools.html">Tools</a></li>
+          <li><a href="blog.html">Write-Ups</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">// MORE</div>
+        <ul class="footer-links" role="list">
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">// EXTERNAL</div>
+        <ul class="footer-links" role="list">
+          <li><a href="https://www.hackthebox.com" target="_blank" rel="noopener">HackTheBox ↗</a></li>
+          <li><a href="https://tryhackme.com" target="_blank" rel="noopener">TryHackMe ↗</a></li>
+          <li><a href="https://owasp.org" target="_blank" rel="noopener">OWASP ↗</a></li>
+          <li><a href="https://cve.mitre.org" target="_blank" rel="noopener">CVE Database ↗</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 <span class="red">NYXSociety</span> // Ethical Hacker Portal // All rights reserved.</p>
+      <nav class="secondary-nav" aria-label="Secondary navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a href="resources.html">Resources</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

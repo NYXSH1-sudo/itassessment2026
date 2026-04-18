@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery // NYXSociety</title>
+  <meta name="description" content="Visual documentation of cybersecurity research, CTF challenges, and lab work." />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+    .reveal.revealed{opacity:1;transform:none}
+  </style>
+</head>
+<body>
+
+<nav id="main-nav" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">&nbsp;NYXSOCIETY</a>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="tools.html">Tools</a></li>
+      <li><a href="blog.html">Write-Ups</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="page-header" data-label="GALLERY">
+  <div class="container">
+    <div class="page-header-breadcrumb">
+      <a href="index.html">HOME</a> &nbsp;/&nbsp; GALLERY
+    </div>
+    <h1>VISUAL ARCHIVE</h1>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">// DOCUMENTED WORK</div>
+      <p class="section-desc">Screenshots, lab setups, CTF victories, and field documentation. Click any image to view full size.</p>
+    </div>
+
+    <div class="gallery-grid reveal" role="list">
+
+      <a href="#" class="gallery-item" role="listitem"
+         data-large="images/gallery/large1.jpg"
+         data-caption="// Terminal — Initial foothold via reverse shell"
+         aria-label="Terminal screenshot showing reverse shell connection, click to enlarge">
+        <img src="images/gallery/thumb1.jpg"
+             alt="Terminal window showing a successful reverse shell connection on a compromised Linux server" />
+        <div class="gallery-overlay">
+          <div>
+            <div class="gallery-caption">REVERSE SHELL</div>
+            <span class="gallery-tag">// PENTESTING</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="gallery-item" role="listitem"
+         data-large="images/gallery/large2.jpg"
+         data-caption="// Wireshark — DNS exfiltration packet capture"
+         aria-label="Wireshark packet capture showing DNS exfiltration traffic, click to enlarge">
+        <img src="images/gallery/thumb2.jpg"
+             alt="Wireshark network traffic analysis showing suspicious DNS query patterns used for data exfiltration" />
+        <div class="gallery-overlay">
+          <div>
+            <div class="gallery-caption">PACKET CAPTURE</div>
+            <span class="gallery-tag">// NETWORK FORENSICS</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="gallery-item" role="listitem"
+         data-large="images/gallery/large3.jpg"
+         data-caption="// Ghidra — Malware disassembly view"
+         aria-label="Ghidra reverse engineering tool showing malware disassembly, click to enlarge">
+        <img src="images/gallery/thumb3.jpg"
+             alt="Ghidra reverse engineering tool displaying disassembled malware code with annotated functions" />
+        <div class="gallery-overlay">
+          <div>
+            <div class="gallery-caption">MALWARE RE</div>
+            <span class="gallery-tag">// REVERSE ENGINEERING</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="gallery-item" role="listitem"
+         data-large="images/gallery/large4.jpg"
+         data-caption="// Burp Suite — Intercepted HTTPS request"
+         aria-label="Burp Suite proxy showing intercepted HTTPS web request, click to enlarge">
+        <img src="images/gallery/thumb4.jpg"
+             alt="Burp Suite proxy tool displaying an intercepted HTTPS request with JWT token visible in headers" />
+        <div class="gallery-overlay">
+          <div>
+            <div class="gallery-caption">BURP SUITE</div>
+            <span class="gallery-tag">// WEB APP SEC</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="gallery-item" role="listitem"
+         data-large="images/gallery/large5.jpg"
+         data-caption="// HTB — Root flag captured on Lame machine"
+         aria-label="HackTheBox root flag capture on Lame machine, click to enlarge">
+        <img src="images/gallery/thumb5.jpg"
+             alt="HackTheBox terminal showing root.txt flag successfully captured on the Lame practice machine" />
+        <div class="gallery-overlay">
+          <div>
+            <div class="gallery-caption">HTB ROOT</div>
+            <span class="gallery-tag">// CTF</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="gallery-item" role="listitem"
+         data-large="images/gallery/large6.jpg"
+         data-caption="// Lab — Kali Linux multi-monitor setup"
+         aria-label="Kali Linux penetration testing workstation setup, click to enlarge">
+        <img src="images/gallery/thumb6.jpg"
+             alt="Penetration testing workstation running Kali Linux with multiple monitors displaying security tools" />
+        <div class="gallery-overlay">
+          <div>
+            <div class="gallery-caption">THE WORKSTATION</div>
+            <span class="gallery-tag">// LAB SETUP</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="gallery-item" role="listitem"
+         data-large="images/gallery/large7.jpg"
+         data-caption="// Metasploit — Active sessions on target"
+         aria-label="Metasploit framework showing active Meterpreter sessions, click to enlarge">
+        <img src="images/gallery/thumb7.jpg"
+             alt="Metasploit Framework console showing multiple active Meterpreter sessions on authorized test targets" />
+        <div class="gallery-overlay">
+          <div>
+            <div class="gallery-caption">METASPLOIT</div>
+            <span class="gallery-tag">// EXPLOITATION</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="gallery-item" role="listitem"
+         data-large="images/gallery/large8.jpg"
+         data-caption="// Network map — Discovered topology"
+         aria-label="Network topology map from enumeration scan, click to enlarge">
+        <img src="images/gallery/thumb8.jpg"
+             alt="Zenmap network topology visualization showing discovered hosts and their connections on a test network" />
+        <div class="gallery-overlay">
+          <div>
+            <div class="gallery-caption">NETWORK MAP</div>
+            <span class="gallery-tag">// RECON</span>
+          </div>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <button id="lightbox-close" class="lightbox-close" aria-label="Close image viewer">✕</button>
+  <img id="lightbox-img" src="" alt="Enlarged gallery image" />
+  <p id="lightbox-caption" class="lightbox-caption"></p>
+</div>
+
+<footer role="contentinfo">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo" style="margin-bottom:1rem;">&nbsp;NYXSOCIETY</div>
+        <p>Authorized security research &amp; ethical hacking.<br />All activities performed with explicit written permission.</p>
+        <p style="margin-top:1rem;">📍 Kathmandu, Nepal<br />
+          ✉ <a href="mailto:sheshanksharma61@gmail.com">sheshanksharma61@gmail.com</a>
+        </p>
+      </div>
+      <div>
+        <div class="footer-col-title">// NAVIGATE</div>
+        <ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="tools.html">Tools</a></li><li><a href="blog.html">Write-Ups</a></li></ul>
+      </div>
+      <div>
+        <div class="footer-col-title">// MORE</div>
+        <ul class="footer-links"><li><a href="gallery.html">Gallery</a></li><li><a href="resources.html">Resources</a></li><li><a href="contact.html">Contact</a></li></ul>
+      </div>
+      <div>
+        <div class="footer-col-title">// EXTERNAL</div>
+        <ul class="footer-links">
+          <li><a href="https://www.hackthebox.com" target="_blank" rel="noopener">HackTheBox ↗</a></li>
+          <li><a href="https://tryhackme.com" target="_blank" rel="noopener">TryHackMe ↗</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 <span class="red">NYXSociety</span> // All rights reserved.</p>
+      <nav class="secondary-nav" aria-label="Secondary navigation">
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a><a href="resources.html">Resources</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

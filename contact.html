@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact // NYXSociety</title>
+  <meta name="description" content="Get in touch for security research inquiries, penetration testing engagements, and collaborations." />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+    .reveal.revealed{opacity:1;transform:none}
+  </style>
+</head>
+<body>
+
+<nav id="main-nav" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">&nbsp;NYXSOCIETY</a>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="tools.html">Tools</a></li>
+      <li><a href="blog.html">Write-Ups</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="page-header" data-label="CONTACT">
+  <div class="container">
+    <div class="page-header-breadcrumb">
+      <a href="index.html">HOME</a> &nbsp;/&nbsp; CONTACT
+    </div>
+    <h1>REACH OUT</h1>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- LEFT: Info -->
+      <div class="reveal">
+        <div class="section-label">// CONTACT INFO</div>
+        <h2 class="section-title">GET IN<br>TOUCH</h2>
+        <p>All penetration testing work is performed under authorized engagements only. Before reaching out, please confirm you have written permission for any target you wish to discuss.</p>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">✉</div>
+          <div>
+            <span class="contact-detail-label">EMAIL</span>
+            <span class="contact-detail-value">
+              <a href="mailto:sheshanksharma61@gmail.com">sheshanksharma61@gmail.com</a>
+            </span>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-detail-icon">📍</div>
+          <div>
+            <span class="contact-detail-label">LOCATION</span>
+            <span class="contact-detail-value">Kathmandu, Nepal</span>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-detail-icon">🔒</div>
+          <div>
+            <span class="contact-detail-label">ENCRYPTED COMMS</span>
+            <span class="contact-detail-value">PGP key available on request</span>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-detail-icon">⏱</div>
+          <div>
+            <span class="contact-detail-label">RESPONSE TIME</span>
+            <span class="contact-detail-value">48–72 hours (business days)</span>
+          </div>
+        </div>
+
+        <div class="terminal-block" style="margin-top:2rem;">
+          <div class="t-bar">
+            <div class="t-dot red"></div>
+            <div class="t-dot yellow"></div>
+            <div class="t-dot green"></div>
+          </div>
+          <span class="t-line"><span class="t-prompt">NYXsoc@sec:~$ </span><span class="t-cmd">whois contact</span></span>
+          <span class="t-line t-out">Name:     Ethical Hacker</span>
+          <span class="t-line t-ok">Status:   Available for Hire</span>
+          <span class="t-line t-ok">Scope:    Authorized Testing Only</span>
+          <span class="t-line t-out">PGP:      0xDEADBEEF</span>
+        </div>
+      </div>
+
+      <!-- RIGHT: Form -->
+      <div class="reveal">
+        <div class="section-label">// SEND MESSAGE</div>
+        <h2 class="section-title">OPEN A<br>CHANNEL</h2>
+
+        <div id="form-success" class="form-success" role="alert">
+          <span class="t-ok">// TRANSMISSION SUCCESSFUL</span><br/>
+          Message received. Expect a response within 48–72 hours.
+        </div>
+
+        <form id="contact-form" class="contact-form" novalidate aria-label="Contact form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cf-name">// NAME</label>
+              <input type="text" id="cf-name" name="name"
+                     placeholder="seshank kumar sharma"
+                     autocomplete="name"
+                     aria-required="true"
+                     aria-describedby="err-name" />
+              <span class="field-error" id="err-name" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <label for="cf-email">// EMAIL</label>
+              <input type="email" id="cf-email" name="email"
+                     placeholder="seshanksharma61@gmail.com"
+                     autocomplete="email"
+                     aria-required="true"
+                     aria-describedby="err-email" />
+              <span class="field-error" id="err-email" role="alert"></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="cf-subject">// SUBJECT</label>
+            <select id="cf-subject" name="subject" aria-required="true" aria-describedby="err-subject">
+              <option value="">-- SELECT INQUIRY TYPE --</option>
+              <option value="pentest">Penetration Testing Engagement</option>
+              <option value="bugbounty">Bug Bounty Collaboration</option>
+              <option value="forensics">Digital Forensics / Incident Response</option>
+              <option value="training">Security Training / Workshop</option>
+              <option value="disclosure">Responsible Disclosure</option>
+              <option value="other">Other</option>
+            </select>
+            <span class="field-error" id="err-subject" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="cf-message">// MESSAGE</label>
+            <textarea id="cf-message" name="message"
+                      placeholder="// Describe your inquiry. Include scope, timeline, and any relevant details..."
+                      aria-required="true"
+                      aria-describedby="err-message"></textarea>
+            <span class="field-error" id="err-message" role="alert"></span>
+          </div>
+
+          <div class="form-group" style="flex-direction:row;align-items:center;gap:0.75rem;">
+            <input type="checkbox" id="cf-auth" name="authorization" style="width:auto;border:none;background:none;" />
+            <label for="cf-auth" style="font-family:var(--font-mono);font-size:0.72rem;color:var(--text-secondary);text-transform:none;letter-spacing:0.05em;cursor:pointer;">
+              I confirm all activities discussed are authorized and within legal boundaries.
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="align-self:flex-start;margin-top:0.5rem;">
+            &#62;_ SEND TRANSMISSION
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer role="contentinfo">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo" style="margin-bottom:1rem;">&nbsp;NYXSOCIETY</div>
+        <p>Authorized security research &amp; ethical hacking.<br />All activities performed with explicit written permission.</p>
+        <p style="margin-top:1rem;">📍 Kathmandu, Nepal<br />
+          ✉ <a href="mailto:contact@nyxsociety.sec">contact@nyxsociety.sec</a>
+        </p>
+      </div>
+      <div>
+        <div class="footer-col-title">// NAVIGATE</div>
+        <ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="tools.html">Tools</a></li><li><a href="blog.html">Write-Ups</a></li></ul>
+      </div>
+      <div>
+        <div class="footer-col-title">// MORE</div>
+        <ul class="footer-links"><li><a href="gallery.html">Gallery</a></li><li><a href="resources.html">Resources</a></li><li><a href="contact.html">Contact</a></li></ul>
+      </div>
+      <div>
+        <div class="footer-col-title">// EXTERNAL</div>
+        <ul class="footer-links">
+          <li><a href="https://www.hackthebox.com" target="_blank" rel="noopener">HackTheBox ↗</a></li>
+          <li><a href="https://owasp.org" target="_blank" rel="noopener">OWASP ↗</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 <span class="red">NYXSociety</span> // All rights reserved.</p>
+      <nav class="secondary-nav" aria-label="Secondary navigation">
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a><a href="resources.html">Resources</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

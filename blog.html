@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Write-Ups // NYXSociety</title>
+  <meta name="description" content="CTF write-ups, vulnerability research, and cybersecurity tutorials." />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+    .reveal.revealed{opacity:1;transform:none}
+    .tag-filter { display:flex; gap:0.5rem; flex-wrap:wrap; margin:2rem 0 0; }
+    .tag-btn {
+      font-family:var(--font-mono); font-size:0.68rem; padding:0.3rem 0.75rem;
+      border:1px solid var(--border); background:transparent; color:var(--text-dim);
+      cursor:pointer; letter-spacing:0.15em; text-transform:uppercase; transition:all 0.2s;
+    }
+    .tag-btn:hover, .tag-btn.active { border-color:var(--accent-red); color:var(--accent-red); background:var(--accent-glow); }
+  </style>
+</head>
+<body>
+
+<nav id="main-nav" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">&nbsp;NYXSOCIETY</a>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="tools.html">Tools</a></li>
+      <li><a href="blog.html">Write-Ups</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="page-header" data-label="WRITEUPS">
+  <div class="container">
+    <div class="page-header-breadcrumb"><a href="index.html">HOME</a> &nbsp;/&nbsp; WRITE-UPS</div>
+    <h1>FIELD NOTES</h1>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">// RESEARCH LOG</div>
+      <h2 class="section-title">DOCUMENTED EXPLOITS &amp;<br>RESEARCH</h2>
+      <p class="section-desc">Technical write-ups of CTF challenges, bug bounty findings, and original research. All targets were authorized.</p>
+      <div class="tag-filter" role="group" aria-label="Filter posts">
+        <button class="tag-btn active">ALL</button>
+        <button class="tag-btn">CTF</button>
+        <button class="tag-btn">WEB APP</button>
+        <button class="tag-btn">NETWORK</button>
+        <button class="tag-btn">MALWARE</button>
+        <button class="tag-btn">OSINT</button>
+        <button class="tag-btn">FORENSICS</button>
+      </div>
+    </div>
+
+    <div class="blog-grid reveal" style="margin-top:2rem;">
+
+      <a href="#" class="blog-card">
+        <img src="images/gallery/thumb1.jpg" alt="Terminal showing SQL injection output on a vulnerable web application" class="blog-card-img" />
+        <div class="blog-card-body">
+          <div class="blog-card-meta"><span>CTF</span><span>WEB</span><span>2025-01-15</span></div>
+          <div class="blog-card-title">SQL Injection to Root: HackTheBox Writeup</div>
+          <p class="blog-card-excerpt">Chaining a UNION-based SQLi with a file write to achieve RCE on a misconfigured MySQL instance running as root.</p>
+        </div>
+      </a>
+
+      <a href="#" class="blog-card">
+        <img src="images/gallery/thumb2.jpg" alt="Wireshark capture showing DNS tunneling traffic patterns" class="blog-card-img" />
+        <div class="blog-card-body">
+          <div class="blog-card-meta"><span>NETWORK</span><span>FORENSICS</span><span>2025-01-08</span></div>
+          <div class="blog-card-title">DNS Tunneling: Detection &amp; Prevention</div>
+          <p class="blog-card-excerpt">How attackers use DNS to exfiltrate data and the Wireshark/Zeek signatures to catch them before damage is done.</p>
+        </div>
+      </a>
+
+      <a href="#" class="blog-card">
+        <img src="images/gallery/thumb3.jpg" alt="Ghidra decompiler output of a banking trojan sample" class="blog-card-img" />
+        <div class="blog-card-body">
+          <div class="blog-card-meta"><span>MALWARE</span><span>RE</span><span>2024-12-21</span></div>
+          <div class="blog-card-title">Reversing a Banking Trojan with Ghidra</div>
+          <p class="blog-card-excerpt">Step-by-step static and dynamic analysis of a credential-harvesting dropper found in a phishing campaign.</p>
+        </div>
+      </a>
+
+      <a href="#" class="blog-card">
+        <img src="images/gallery/thumb4.jpg" alt="Burp Suite showing JWT token vulnerability in web application" class="blog-card-img" />
+        <div class="blog-card-body">
+          <div class="blog-card-meta"><span>WEB APP</span><span>BUG BOUNTY</span><span>2024-12-10</span></div>
+          <div class="blog-card-title">Breaking JWT: Algorithm Confusion Attack</div>
+          <p class="blog-card-excerpt">Exploiting RS256 to HS256 algorithm confusion to forge admin tokens. A $1,500 bug bounty finding.</p>
+        </div>
+      </a>
+
+      <a href="#" class="blog-card">
+        <img src="images/gallery/thumb5.jpg" alt="OSINT investigation map showing target's digital footprint" class="blog-card-img" />
+        <div class="blog-card-body">
+          <div class="blog-card-meta"><span>OSINT</span><span>RECON</span><span>2024-11-28</span></div>
+          <div class="blog-card-title">OSINT Masterclass: Building a Target Profile</div>
+          <p class="blog-card-excerpt">Using FOCA, Maltego, and passive DNS to build a comprehensive attack surface map with zero active probing.</p>
+        </div>
+      </a>
+
+      <a href="#" class="blog-card">
+        <img src="images/gallery/thumb6.jpg" alt="Memory dump analysis showing malware persistence mechanism" class="blog-card-img" />
+        <div class="blog-card-body">
+          <div class="blog-card-meta"><span>FORENSICS</span><span>IR</span><span>2024-11-15</span></div>
+          <div class="blog-card-title">Memory Forensics: Hunting Process Injection</div>
+          <p class="blog-card-excerpt">Using Volatility3 to detect and extract shellcode injected via Process Hollowing in a live memory dump.</p>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<footer role="contentinfo">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo" style="margin-bottom:1rem;">&nbsp;NYXSOCIETY</div>
+        <p>Authorized security research &amp; ethical hacking.</p>
+        <p style="margin-top:1rem;">📍 Kathmandu, Nepal<br />✉ <a href="mailto:sheshanksharma61@gmail.com">sheshanksharma61@gmail.com</a></p>
+      </div>
+      <div><div class="footer-col-title">// NAVIGATE</div><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="tools.html">Tools</a></li><li><a href="blog.html">Write-Ups</a></li></ul></div>
+      <div><div class="footer-col-title">// MORE</div><ul class="footer-links"><li><a href="gallery.html">Gallery</a></li><li><a href="resources.html">Resources</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><div class="footer-col-title">// EXTERNAL</div><ul class="footer-links"><li><a href="https://www.hackthebox.com" target="_blank" rel="noopener">HackTheBox ↗</a></li><li><a href="https://tryhackme.com" target="_blank" rel="noopener">TryHackMe ↗</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 <span class="red">NYXSociety</span> // All rights reserved.</p>
+      <nav class="secondary-nav" aria-label="Secondary navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a><a href="resources.html">Resources</a></nav>
+    </div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

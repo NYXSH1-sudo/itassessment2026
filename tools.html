@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tools // FSociety</title>
+  <meta name="description" content="Cybersecurity toolkit — penetration testing, forensics, and OSINT tools used in research." />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+    .reveal.revealed{opacity:1;transform:none}
+    table.tools-table td.cat-cell {
+      background: #111;
+      color: var(--accent-red);
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      writing-mode: vertical-lr;
+      text-orientation: mixed;
+      transform: rotate(180deg);
+      text-align: center;
+      padding: 1.5rem 0.6rem;
+      border-right: 1px solid var(--accent-red);
+      width: 30px;
+    }
+  </style>
+</head>
+<body>
+
+<nav id="main-nav" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">&nbsp;NYXSOCIETY</a>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="tools.html">Tools</a></li>
+      <li><a href="blog.html">Write-Ups</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="page-header" data-label="TOOLS">
+  <div class="container">
+    <div class="page-header-breadcrumb">
+      <a href="index.html">HOME</a> &nbsp;/&nbsp; TOOLS
+    </div>
+    <h1>THE ARSENAL</h1>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">// TOOLKIT</div>
+      <h2 class="section-title">TOOLS OF THE TRADE</h2>
+      <p class="section-desc">A curated list of tools used in authorized penetration testing, digital forensics, and OSINT research. Use responsibly.</p>
+    </div>
+
+    <div class="tools-table-wrap reveal">
+      <table class="tools-table" role="table" aria-label="Security tools reference table">
+        <thead>
+          <tr>
+            <th scope="col" colspan="2">TOOL / CATEGORY</th>
+            <th scope="col">DESCRIPTION</th>
+            <th scope="col">USE CASE</th>
+            <th scope="col">PLATFORM</th>
+            <th scope="col">SKILL LEVEL</th>
+            <th scope="col">STATUS</th>
+          </tr>
+        </thead>
+        <tbody>
+
+          <!-- RECON category spans 3 rows -->
+          <tr>
+            <td class="cat-cell" rowspan="3">RECON</td>
+            <td><strong style="color:var(--accent-white)">Nmap</strong></td>
+            <td>Network mapper and port scanner — the gold standard for host discovery and service enumeration.</td>
+            <td>Port scanning, OS detection, version detection</td>
+            <td>Linux / Win / Mac</td>
+            <td><span class="badge badge-amber">INTERMEDIATE</span></td>
+            <td><span class="badge badge-red">ACTIVE</span></td>
+          </tr>
+          <tr>
+            <td><strong style="color:var(--accent-white)">theHarvester</strong></td>
+            <td>OSINT tool for gathering emails, subdomains, hosts, employee names from public sources.</td>
+            <td>Email harvesting, subdomain enumeration</td>
+            <td>Linux</td>
+            <td><span class="badge badge-dim">BEGINNER</span></td>
+            <td><span class="badge badge-red">ACTIVE</span></td>
+          </tr>
+          <tr>
+            <td><strong style="color:var(--accent-white)">Shodan</strong></td>
+            <td>Search engine for internet-connected devices. Reveals exposed services, vulnerabilities, and misconfigurations.</td>
+            <td>External attack surface mapping</td>
+            <td>Web / CLI</td>
+            <td><span class="badge badge-amber">INTERMEDIATE</span></td>
+            <td><span class="badge badge-red">ACTIVE</span></td>
+          </tr>
+
+          <!-- WEB APP spans 3 rows -->
+          <tr>
+            <td class="cat-cell" rowspan="3">WEB APP</td>
+            <td><strong style="color:var(--accent-white)">Burp Suite Pro</strong></td>
+            <td>The definitive web application security testing platform. Proxy, scanner, intruder, repeater, and more.</td>
+            <td>Web app pentesting, API testing</td>
+            <td>Linux / Win / Mac</td>
+            <td><span class="badge badge-red">ADVANCED</span></td>
+            <td><span class="badge badge-red">ACTIVE</span></td>
+          </tr>
+          <tr>
+            <td><strong style="color:var(--accent-white)">SQLMap</strong></td>
+            <td>Automated SQL injection detection and exploitation tool. Supports MySQL, MSSQL, PostgreSQL, Oracle.</td>
+            <td>SQL injection testing</td>
+            <td>Linux / Win</td>
+            <td><span class="badge badge-amber">INTERMEDIATE</span></td>
+            <td><span class="badge badge-red">ACTIVE</span></td>
+          </tr>
+          <tr>
+            <td><strong style="color:var(--accent-white)">Gobuster</strong></td>
+            <td>Directory and file brute-forcing tool using wordlists. Also supports DNS subdomain enumeration.</td>
+            <td>Directory enumeration, subdomain discovery</td>
+            <td>Linux</td>
+            <td><span class="badge badge-dim">BEGINNER</span></td>
+            <td><span class="badge badge-red">ACTIVE</span></td>
+          </tr>
+
+          <!-- EXPLOITATION spans 2 rows -->
+          <tr>
+            <td class="cat-cell" rowspan="2">EXPLOIT</td>
+            <td><strong style="color:var(--accent-white)">Metasploit Framework</strong></td>
+            <td>World's most used penetration testing framework. Exploit development, payload generation, post-exploitation.</td>
+            <td>Exploitation, post-exploitation, C2</td>
+            <td>Linux / Win</td>
+            <td><span class="badge badge-red">ADVANCED</span></td>
+            <td><span class="badge badge-red">ACTIVE</span></td>
+          </tr>
+          <tr>
+            <td><strong style="color:var(--accent-white)">Impacket</strong></td>
+            <td>Python library for working with network protocols. PsExec, secretsdump, WMIexec for Windows exploitation.</td>
+            <td>Windows Active Directory attacks</td>
+            <td>Linux</td>
+            <td><span class="badge badge-red">ADVANCED</span></td>
+            <td><span class="badge badge-red">ACTIVE</span></td>
+          </tr>
+
+          <!-- FORENSICS spans 2 rows -->
+          <tr>
+            <td class="cat-cell" rowspan="2">FORENSICS</td>
+            <td><strong style="color:var(--accent-white)">Autopsy / Sleuth Kit</strong></td>
+            <td>Open-source digital forensics platform. Disk image analysis, timeline creation, artifact extraction.</td>
+            <td>Disk forensics, evidence analysis</td>
+            <td>Linux / Win</td>
+            <td><span class="badge badge-amber">INTERMEDIATE</span></td>
+            <td><span class="badge badge-red">ACTIVE</span></td>
+          </tr>
+          <tr>
+            <td><strong style="color:var(--accent-white)">Volatility 3</strong></td>
+            <td>Advanced memory forensics framework. Extract processes, network connections, malware artifacts from RAM dumps.</td>
+            <td>Memory analysis, malware hunting</td>
+            <td>Linux / Win / Mac</td>
+            <td><span class="badge badge-red">ADVANCED</span></td>
+            <td><span class="badge badge-red">ACTIVE</span></td>
+          </tr>
+
+        </tbody>
+
+        <!-- NESTED TABLE: Key resources -->
+        <tfoot>
+          <tr>
+            <td colspan="7" style="padding:0;background:var(--bg-primary);">
+              <table style="width:100%;border-collapse:collapse;font-family:var(--font-mono);font-size:0.75rem;">
+                <tr>
+                  <td style="padding:0.8rem 1.2rem;color:var(--text-dim);border-top:2px solid var(--accent-red);" colspan="2">
+                    // All tools used exclusively on authorized targets. Unauthorized use is illegal.
+                  </td>
+                  <td style="padding:0.8rem 1.2rem;color:var(--text-dim);border-top:2px solid var(--accent-red);text-align:right;" colspan="5">
+                    Last updated: 2025-01 &nbsp;|&nbsp; Total tools active: <span style="color:var(--accent-red)">10</span>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- OS Section -->
+<section class="section section-alt" aria-labelledby="os-heading">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">// OPERATING SYSTEMS</div>
+      <h2 class="section-title" id="os-heading">PRIMARY PLATFORMS</h2>
+    </div>
+    <div class="card-grid reveal" style="margin-top:2rem;grid-template-columns:repeat(3,1fr);">
+      <div class="card">
+        <span class="card-icon">🐉</span>
+        <h3 class="card-title">KALI LINUX</h3>
+        <p class="card-text">Primary attack platform. 600+ pre-installed security tools. Offensive Security maintained. Updated rolling release.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">🦉</span>
+        <h3 class="card-title">PARROT OS</h3>
+        <p class="card-text">Lightweight alternative for resource-constrained environments. Excellent for OSINT and privacy-focused work.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">🍎</span>
+        <h3 class="card-title">MAC OS</h3>
+        <p class="card-text">Primary development and testing environment for macOS-specific security research and ethical hacking.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer role="contentinfo">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo" style="margin-bottom:1rem;">&nbsp;NYXSOCIETY</div>
+        <p>Authorized security research &amp; ethical hacking.</p>
+        <p style="margin-top:1rem;">📍 Kathmandu, Nepal<br />✉ <a href="sheshanksharma61@gmail.com">sheshanksharma61@gmail.com</a></p>
+      </div>
+      <div><div class="footer-col-title">// NAVIGATE</div><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="tools.html">Tools</a></li><li><a href="blog.html">Write-Ups</a></li></ul></div>
+      <div><div class="footer-col-title">// MORE</div><ul class="footer-links"><li><a href="gallery.html">Gallery</a></li><li><a href="resources.html">Resources</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><div class="footer-col-title">// EXTERNAL</div><ul class="footer-links"><li><a href="https://www.hackthebox.com" target="_blank" rel="noopener">HackTheBox ↗</a></li><li><a href="https://owasp.org" target="_blank" rel="noopener">OWASP ↗</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 <span class="red">NYXSociety</span> // All rights reserved.</p>
+      <nav class="secondary-nav" aria-label="Secondary navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a><a href="resources.html">Resources</a></nav>
+    </div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
